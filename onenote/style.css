@@ -1,0 +1,85 @@
+:root{
+  --sizer: 15px;
+}
+
+h1, p{
+  display: block;
+  margin: 0px;
+  padding: 0px;
+}
+
+html{
+  height: 100vh;
+  height: 100dvh;
+  width: 100%;
+  margin: 0px;
+  padding: 0px;
+  background-color: var(--backgroundcolor);
+}
+
+
+body{
+  background-color: #000000;
+  margin: 0px;
+  padding: 0px;
+}
+
+main{
+  margin: 0px auto;
+  padding: 0px;
+  min-height: 100dvh;
+  max-width: 1200px;
+  padding: calc(var(--sizer) * 3) var(--sizer);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--sizer) * 3);
+}
+
+textarea{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  width: 100%;
+  color: #ffffff;
+  height: auto;
+  width: 100%;
+  margin: 0px;
+  padding: 0px;
+  background-color: rgba(0, 0, 0, 0);
+  outline: none;
+  border: none;
+  font-size: 1rem;
+  resize: none;
+  word-wrap: break-all;
+  overflow: hidden;
+}
+
+#title{
+  font-size: 2rem;
+  font-weight: bold;
+  flex: 0 0 auto
+}
+
+#notearea{
+  height: 100%;
+  flex: 1 1 auto;
+}
+
+nav{
+  padding: calc(var(--sizer) * 1/2);
+  margin: 0px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+nav ul{
+  list-style-type: none;
+  padding: 0px;
+  margin: 0px;
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  justify-content: space-between;
+  gap: var(--sizer);
+}
