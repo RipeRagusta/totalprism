@@ -67,7 +67,7 @@ textarea{
 }
 
 nav{
-  padding: calc(var(--sizer) * 1/2);
+  padding: 0px calc(var(--sizer) * 1/2) calc(var(--sizer) * 1/2) calc(var(--sizer) * 1/2);
   margin: 0px;
   width: 100%;
   box-sizing: border-box;
