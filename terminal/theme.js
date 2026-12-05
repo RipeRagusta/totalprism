@@ -12,7 +12,7 @@ function createThemeCommands()
 			separatorColor: "#ffffff"
 		},
 		{
-			name: "orng",
+			name: "orange",
 			display: true,
 			backgroundColor: "#0d0d0d",
 			color: "#ff6600",
@@ -30,19 +30,10 @@ function createThemeCommands()
 			separatorColor: "#ffffff"
 		},
 		{
-			name: "yllw",
+			name: "yellow",
 			display: true,
 			backgroundColor: "#0d0d0d",
 			color: "#ffff00",
-			consoleColor: "#ff0000",
-			userColor: "#00ff00",
-			separatorColor: "#ffffff"
-		},
-		{
-			name: "mgnt",
-			display: true,
-			backgroundColor: "#0d0d0d",
-			color: "#e600e6",
 			consoleColor: "#ff0000",
 			userColor: "#00ff00",
 			separatorColor: "#ffffff"
@@ -66,7 +57,7 @@ function createThemeCommands()
 			separatorColor: "#ffffff"
 		},
 		{
-			name: "grn",
+			name: "green",
 			display: true,
 			backgroundColor: "#0d0d0d",
 			color: "#00e600",
@@ -75,28 +66,10 @@ function createThemeCommands()
 			separatorColor: "#ffffff"
 		},
 		{
-			name: "bw",
+			name: "white",
 			display: true,
 			backgroundColor: "#0d0d0d",
 			color: "#ffffff",
-			consoleColor: "#ff0000",
-			userColor: "#00ff00",
-			separatorColor: "#ffffff"
-		},
-		{
-			name: "altbw",
-			display: true,
-			backgroundColor: "#0d0d0d",
-			color: "#ffffff",
-			consoleColor: "#ff0000",
-			userColor: "#0000ff",
-			separatorColor: "#ffff00"
-		},
-		{
-			name: "brwn",
-			display: true,
-			backgroundColor: "#0d0d0d",
-			color: "#804000",
 			consoleColor: "#ff0000",
 			userColor: "#00ff00",
 			separatorColor: "#ffffff"

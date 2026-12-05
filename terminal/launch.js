@@ -12,10 +12,7 @@ function createLaunchCommands()
 		{ name: "genericad", url: "../genericad/index.html", display: true},
 		{ name: "seraphims", url: "https://seraphims.org/index.html", display: true},
 		{ name: "old", url: "../old/index.html", display: true},
-		{ name: "housecall2", url: "../housecall2/index.html", display: true},
-		{ name: "follower", url: "../follower/index.html", display: true},
-		{ name: "cybercide", url: "../cybercide/index.html", display: true},
-		{ name: "redman", url: "../redman/index.html", display: true},
+		{ name: "onenote", url: "../onenote/index.html", display: true},
 	];
 
 	launchTargets = JSON.parse(JSON.stringify(defaultLaunchTargets));
