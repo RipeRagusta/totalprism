@@ -13,7 +13,7 @@ function initalize()
         }
     }
 
-    resizeAllTextareas() 
+    resizeAllTextareas();
     
   	document.addEventListener("input", handleTextareaResize);
   	window.addEventListener("resize", handleTextareaResize);
@@ -39,6 +39,8 @@ function initalize()
                 {
                     document.getElementById("notearea").value = saveData.note;
                 }
+
+                resizeAllTextareas();
             }
 
             reader.onerror = function(event) 
