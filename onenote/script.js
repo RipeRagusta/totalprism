@@ -41,6 +41,7 @@ function initalize()
                 }
 
                 resizeAllTextareas();
+                saveTextareaText();
             }
 
             reader.onerror = function(event) 
