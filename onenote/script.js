@@ -51,7 +51,20 @@ function initalize()
 
             reader.readAsText(file);
         }
-    });
+    })
+
+    createThemeCommands();
+    let currentTheme = null;
+
+    if(checkStorage() == true)
+    {
+        if((localStorage.getItem("userThemePreference")) !== null)
+        {
+            currentTheme = localStorage.getItem("userThemePreference");
+        }
+    }
+
+    changeThemeFromName(currentTheme);
 }
 
 function saveTextareaText()

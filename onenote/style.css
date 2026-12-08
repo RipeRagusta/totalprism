@@ -1,5 +1,9 @@
 :root{
   --sizer: 15px;
+  --backgroundcolor: #000d1a;
+  --color: #00ffff;
+  --consolecolor: #ff0000;
+  --usercolor: #00ff00;
 }
 
 h1, p{
@@ -19,7 +23,7 @@ html{
 
 
 body{
-  background-color: #000000;
+  background-color: var(--backgroundcolor);
   margin: 0px;
   padding: 0px;
 }
@@ -41,7 +45,7 @@ textarea{
   margin: 0;
   box-sizing: border-box;
   width: 100%;
-  color: #ffffff;
+  color: var(--color);
   height: auto;
   width: 100%;
   margin: 0px;
@@ -82,4 +86,27 @@ nav ul{
   width: 100%;
   justify-content: space-between;
   gap: var(--sizer);
+}
+
+button{
+  border: 1px solid var(--color);
+  color: var(--color);
+  background-color: var(--backgroundcolor);
+  padding: calc(var(--sizer) * 1/2);
+  box-sizing: border-box;
+}
+
+button{
+  color: var(--color);
+  border: 1px solid var(--color);
+}
+
+button:hover{
+  color: var(--usercolor);
+  border: 1px solid var(--usercolor);
+}
+
+button:active{
+  color: var(--consolecolor);
+  border: 1px solid var(--consolecolor);
 }
