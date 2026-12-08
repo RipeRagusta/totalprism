@@ -3,14 +3,11 @@ function createLaunchCommands()
 	defaultLaunchTargets = 
 	[
 		{ name: "cyberclicker2101", url: "../cyberclicker2101/index.html", display: true},
-		{ name: "flesh", url: "https://flesh.enterprises/index.html", display: true},
 		{ name: "fleshphotography", url: "../fleshphotography/index.html", display: true},
 		{ name: "housecall", url: "../housecall/index.html", display: true},
 		{ name: "jumpgame", url: "../jumpgame/index.html", display: true},
-		{ name: "ragusta", url: "https://ragusta.com/index.html", display: true},
 		{ name: "genericinvitation", url: "../genericinvitation/index.html", display: true},
 		{ name: "genericad", url: "../genericad/index.html", display: true},
-		{ name: "seraphims", url: "https://seraphims.org/index.html", display: true},
 		{ name: "old", url: "../old/index.html", display: true},
 		{ name: "onenote", url: "../onenote/index.html", display: true},
 	];
