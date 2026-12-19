@@ -109,8 +109,12 @@ function handleTextareaResize()
 
 function resizeTextarea(textarea) 
 {
-  textarea.style.height = "auto";
-  textarea.style.height = textarea.scrollHeight + "px";
+    const pageScroll = window.scrollY;
+    const boxScroll = textarea.scrollTop;
+    textarea.style.height = "auto";
+    textarea.style.height = textarea.scrollHeight + "px";
+    textarea.scrollTop = boxScroll;
+    window.scrollTo(0, pageScroll);
 }
 
 function resizeAllTextareas() 
