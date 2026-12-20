@@ -2,14 +2,14 @@ function createLaunchCommands()
 {
 	defaultLaunchTargets = 
 	[
-		{ name: "cyberclicker2101", url: "../cyberclicker2101/index.html", display: true},
-		{ name: "fleshphotography", url: "../fleshphotography/index.html", display: true},
-		{ name: "housecall", url: "../housecall/index.html", display: true},
-		{ name: "jumpgame", url: "../jumpgame/index.html", display: true},
-		{ name: "genericinvitation", url: "../genericinvitation/index.html", display: true},
-		{ name: "genericad", url: "../genericad/index.html", display: true},
-		{ name: "old", url: "../old/index.html", display: true},
-		{ name: "onenote", url: "../onenote/index.html", display: true},
+		{ name: "cyberclicker2101", url: "../cyberclicker2101/", display: true},
+		{ name: "fleshphotography", url: "../fleshphotography/", display: true},
+		{ name: "housecall", url: "../housecall/", display: true},
+		{ name: "jumpgame", url: "../jumpgame/", display: true},
+		{ name: "genericinvitation", url: "../genericinvitation/", display: true},
+		{ name: "genericad", url: "../genericad/", display: true},
+		{ name: "old", url: "../old/", display: true},
+		{ name: "onenote", url: "../onenote/", display: true},
 	];
 
 	launchTargets = JSON.parse(JSON.stringify(defaultLaunchTargets));
