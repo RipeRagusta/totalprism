@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0">
+	<title>Flesh Enterprises</title>
+	<meta name="description" content=""> 
+	<meta name="robots" content="nosnippet">
+	<link rel="stylesheet" href="./initialize.css">
+	<style>
+		body{
+  			background-color: #000000;
+		}
+
+		main{
+			display: flex;
+  			justify-content: center;
+  			align-items: center;
+		}
+
+		#eye{
+			width: 70%;
+			max-width: 70%;
+			height: auto;
+			max-height: 64.3vh;
+			max-height: 64.3dvh;
+			padding: 0px;
+  			margin: 0px;
+			display: block;
+			position: fixed;
+			object-fit: contain;
+			animation: flash 2s linear infinite;
+		}
+
+		@keyframes flash{
+			0% { content: url("./enterprises logo3.png"); }
+ 		 	7.25% { content: url("./enterprises logo2.png"); }
+ 		 	100% { content: url("./enterprises logo2.png"); }
+ 		}
+	</style>
+	<link rel="icon" type="image/png" href="./Logo.png">
+	<link rel="apple-touch-icon" href="./Logo.png">
+	<script src="./randomizer.js"></script>
+</head>
+<body onload="firstrandom(3)">
+	<a id="reseter" href="./4.html" style="text-decoration: none;">
+		<main>
+			<img src="./enterprises logo2.png" alt="Flesh enterprises" height="500" width="500" id="eye">
+		</main>
+	</a>
+</body>
+</html>

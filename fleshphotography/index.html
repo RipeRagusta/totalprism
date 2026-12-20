@@ -1,33 +1,42 @@
 <!DOCTYPE html>
-<html lang ="en">
+<html lang="en">
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width,initial-scale=1.0">
-	<title>Flesh Photography</title>
-	<link rel="stylesheet" href="./style.css">
-	<link rel="shortcut icon" type="image" href="./assets/Logo.png">
-	<script src="./script.js"></script>
+	<title>Flesh Enterprises</title>
+	<meta name="description" content=""> 
+	<meta name="robots" content="nosnippet">
+	<link rel="stylesheet" href="./initialize.css">
+	<style>
+		body{
+			background-color: #ffb6c1;
+		}
+
+		main{
+			display: flex;
+  			justify-content: center;
+  			align-items: center;
+		}
+
+		#logo{
+			height: 35vh;
+			height: 35dvh;
+			width: auto;
+			max-width: 55%;
+			object-fit: contain;
+			padding: 0px;
+  			margin: 0px;
+		}
+	</style>
+	<link rel="icon" type="image/png" href="./Logo.png">
+	<link rel="apple-touch-icon" href="./Logo.png">
+	<script src="./randomizer.js"></script>
 </head>
-<body onload="indexInitialize()">
-	<nav>
-		<ul>
-			<li><a href="./"><p>Home</p></a></li>
-			<li><a href="./photos1.html"><p>Photos</p></a></li>
-		</ul>
-	</nav>
-	<header>
-		<img src="./assets/g66017.png" height="173" width="256" alt="Flesh photography" class="hero">
-	</header>
-	<main>
-  		<div class="page" id="indexdisplay">
-  			<p class="text">This is a website for photos.</p>
-  			<img src="./assets/newLogo.png" height="388" width="388" alt="Flesh photography graphic 1" class="logo" id="logo-1">
-  			<p class="text">There are photos on this website.</p>
-  			<img src="./assets/g1448.png" width="200" alt="Flesh photography graphic 2" class="logo" id="logo-2">
-  		</div>
-	</main>
-	<footer>
-		<small>&copy; Flesh Photography, All rights reserved.</small>
-	</footer>
+<body onload="firstrandom(1)">
+	<a id="reseter" href="./2.html" style="text-decoration: none;">
+		<main>
+			<img src="./stretched.png" alt="Flesh enterprises" height="500" width="500" id="logo">
+		</main>
+	</a>
 </body>
 </html>
