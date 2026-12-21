@@ -47,8 +47,8 @@ function expandPhoto(number)
 	{
 		displaying = true;
 		timeOut = true;
-		bigPhoto.src = number + "-small.jpg";
-		bigPhoto.src = number + ".jpg";
+		bigPhoto.src = "../" + number + "-small.jpg";
+		bigPhoto.src = "../" + number + ".jpg";
 		document.body.prepend(bigPhoto);
 		document.body.style.cursor = "pointer";
 
@@ -64,8 +64,8 @@ function keyboardInputExpandPhoto(number)
 	if(displaying == false && entering == true)
 	{
 		displaying = true;
-		bigPhoto.src = number + "-small.jpg";
-		bigPhoto.src = number + ".jpg";
+		bigPhoto.src = "../" + number + "-small.jpg";
+		bigPhoto.src = "../" + number + ".jpg";
 		document.body.prepend(bigPhoto);
 		document.body.style.cursor = "pointer";
 	}
