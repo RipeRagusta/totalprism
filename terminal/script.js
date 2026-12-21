@@ -185,7 +185,7 @@ function initialize()
 			argumentsNeeded: 0,
 			function: () => 
 	        {
-	        	window.location.href = "./index.html";
+	        	window.location.href = "./";
 	        }
 		},
 		{
@@ -252,12 +252,11 @@ function initialize()
 		},
 		{
 			name: "home",
-			alias: "h",
 			display: true,
 			argumentsNeeded: 0,
 			function: (commandEntered, splitCommand) => 
 	        {
-				window.location.href = "../index.html";
+				window.location.href = "../";
 	        }
 		},
 	];
