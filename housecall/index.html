@@ -1019,6 +1019,7 @@
                             this.sound.play("mainmenuclick", { rate: Phaser.Math.FloatBetween(0.75, 1) });
                             
                             this.player.canMove = false;
+                            this.player.canShoot = false;
                             this.player.setVelocityX(0);
                             this.cameras.main.pan(worldWidthX / 2, this.sys.game.config.height / 2, 2000, "Sine.easeInOut");
 
@@ -1037,6 +1038,7 @@
                                     {
                                         this.physics.world.setBounds(this.sys.game.config.width, 0, this.sys.game.config.width, 176);
                                         this.player.canMove = true;
+                                        this.player.canShoot = true;
                                     }
                                 });
                             }, [], this);
@@ -1065,6 +1067,7 @@
                                 }
 
                                 this.player.canMove = false;
+                                this.player.canShoot = false;
                                 this.player.setVelocityX(0);
                                 this.cameras.main.pan(worldWidthX / 2, this.sys.game.config.height / 2, 2000, "Sine.easeInOut");
 
@@ -1083,6 +1086,7 @@
                                         {
                                             this.physics.world.setBounds(this.sys.game.config.width, 0, this.sys.game.config.width, 176);
                                             this.player.canMove = true;
+                                            this.player.canShoot = true;
                                         }
                                     });
                                 }, [], this);
@@ -1327,6 +1331,7 @@
                         }
                         
                         this.player.canMove = false;
+                        this.player.canShoot = false;
                         this.player.setVelocityX(0);
                         this.cameras.main.pan(1200 / 2, this.sys.game.config.height / 2, 2000, "Sine.easeInOut");
                         
@@ -1345,6 +1350,7 @@
                                 {
                                     this.physics.world.setBounds(this.sys.game.config.width, 0, this.sys.game.config.width, 176);
                                     this.player.canMove = true;
+                                    this.player.canShoot = true;
                                 }
                             });
                         }, [], this);

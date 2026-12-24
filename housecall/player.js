@@ -147,6 +147,7 @@ class playerBullet extends Phaser.Physics.Arcade.Sprite
         this.quintuplePistolShootingFrames = [4, 6, 8, 10, 12];
         this.playedPistolShootingSound = false;
         this.killed = false;
+        this.canShoot = true;
         
         if(!scene.registry.has("extraBlocks")) 
         {
@@ -686,7 +687,7 @@ class playerBullet extends Phaser.Physics.Arcade.Sprite
             //this.lastPlayerShot = 0;    
         }
 
-        if(this.gameActionActive("useShotgun") && time > this.lastPlayerShot + this.fireRate && this.settings.displayedSettings === false)
+        if(this.gameActionActive("useShotgun") && time > this.lastPlayerShot + this.fireRate && this.settings.displayedSettings === false && this.canShoot === true)
         {
             this.mouseRef.mouse.disableContextMenu();
 
