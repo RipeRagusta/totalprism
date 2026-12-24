@@ -47,7 +47,7 @@ class playerBullet extends Phaser.Physics.Arcade.Sprite
         else
         {
             this.body.velocity.x = this.initialVelocity;
-            this.distance = 275;
+            this.distance = 275 + this.extraDistanceForRange();
         }
           
         if(this.y < 0 || this.y > this.scene.sys.game.config.height || this.x > this.startX + this.distance || this.x < this.startX - this.distance)
