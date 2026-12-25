@@ -21,6 +21,7 @@ class cultOrb extends Phaser.Physics.Arcade.Sprite
       this.scene.physics.velocityFromRotation(angle, this.speed, this.body.velocity);
       this.body.allowGravity = false;
       this.startX = x;
+      this.body.checkCollision.none = false;
     }
 
     update(time, delta)
@@ -32,6 +33,8 @@ class cultOrb extends Phaser.Physics.Arcade.Sprite
         this.setActive(false);
         this.setVisible(false);
         this.body.stop();
+        this.body.enable = false;
+        this.body.checkCollision.none = true;
       }
     }
 
@@ -40,6 +43,8 @@ class cultOrb extends Phaser.Physics.Arcade.Sprite
       this.setActive(false);
       this.setVisible(false);
       this.body.stop();
+      this.body.enable = false;
+      this.body.checkCollision.none = true;
     }
   }
 
