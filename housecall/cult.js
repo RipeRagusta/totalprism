@@ -53,7 +53,7 @@ function cultCreator(scene, cultPositions, gameManager)
         scene.cultOrbHolder = scene.physics.add.group
         ({
           classType: cultOrb,
-          maxSize: 30,
+          maxSize: 180,
           runChildUpdate: false
         });
         
